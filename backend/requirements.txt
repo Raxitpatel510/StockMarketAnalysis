@@ -1,0 +1,99 @@
+# ==========================================================
+# Stock Market Analysis Backend
+# Author : Raxit Patel
+# ==========================================================
+
+# -------------------------
+# FastAPI Framework
+# -------------------------
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+
+# -------------------------
+# Database
+# -------------------------
+sqlalchemy==2.0.43
+alembic==1.16.4
+psycopg2-binary==2.9.10
+
+# -------------------------
+# Validation
+# -------------------------
+pydantic[email]==2.11.7
+email-validator==2.2.0
+
+# -------------------------
+# Environment Variables
+# -------------------------
+python-dotenv==1.1.1
+
+# -------------------------
+# Authentication & Security
+# -------------------------
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.3.0
+python-multipart==0.0.20
+
+# -------------------------
+# HTTP Client
+# -------------------------
+requests==2.32.5
+httpx==0.28.1
+
+# -------------------------
+# Data Analysis
+# -------------------------
+numpy==2.2.6
+pandas==2.2.3
+matplotlib==3.10.5
+seaborn==0.13.2
+
+# -------------------------
+# Stock Market API
+# -------------------------
+yfinance==0.2.65
+
+# -------------------------
+# Machine Learning
+# -------------------------
+scikit-learn==1.7.1
+joblib==1.5.1
+
+# -------------------------
+# Utilities
+# -------------------------
+python-dateutil==2.9.0.post0
+loguru==0.7.3
+
+# -------------------------
+# Testing
+# -------------------------
+pytest==8.4.1
+
+
+# uvicorn==0.35.0
+# alembic==1.16.4
+# psycopg2-binary==2.9.10
+# python-dotenv==1.1.1
+# python-jose[cryptography]==3.5.0
+# passlib[bcrypt]==1.7.4
+# bcrypt==4.3.0
+# python-multipart==0.0.20
+# pydantic==2.11.7
+# email-validator==2.2.0
+# matplotlib==3.10.5
+# seaborn==0.13.2
+# yfinance==0.2.65
+# pytest==8.4.1
+# fastapi==0.116.1
+# sqlalchemy==2.0.43
+# pydantic[email]==2.11.7
+# requests==2.32.5
+# httpx==0.28.1
+# numpy==2.2.6
+# pandas==2.2.3
+# scikit-learn==1.7.1
+# joblib==1.5.1
+# python-dateutil==2.9.0.post0
+# loguru==0.7.3
