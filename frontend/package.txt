@@ -1,0 +1,12 @@
+react-router-dom
+axios
+@reduxjs/toolkit
+react-redux
+react-hook-form
+react-toastify
+react-icons
+recharts
+@mui/material
+@mui/icons-material
+@emotion/react
+@emotion/styled

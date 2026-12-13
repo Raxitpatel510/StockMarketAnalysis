@@ -1,0 +1,413 @@
+/*
+==================================================================
+ Project Name : Stock Market Analysis System
+ Frontend     : React + Vite
+ File Name    : index.css
+
+ Description:
+ -------------
+ Global CSS File
+
+ Responsibilities
+ • CSS Reset
+ • Global Variables
+ • Typography
+ • Buttons
+ • Forms
+ • Utility Classes
+ • Responsive Base
+==================================================================
+*/
+
+
+/* ==========================================================
+   Google Font
+========================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+
+/* ==========================================================
+   CSS Reset
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ==========================================================
+   Root Variables
+========================================================== */
+
+:root{
+
+    --primary-color:#2563eb;
+    --secondary-color:#0f172a;
+
+    --success-color:#16a34a;
+    --danger-color:#dc2626;
+    --warning-color:#f59e0b;
+
+    --background-color:#f5f7fb;
+
+    --white:#ffffff;
+
+    --black:#000000;
+
+    --gray:#64748b;
+
+    --border-color:#dbe4ee;
+
+    --shadow:
+        0 4px 12px rgba(0,0,0,0.08);
+
+}
+
+
+/* ==========================================================
+   HTML
+========================================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+/* ==========================================================
+   Body
+========================================================== */
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:var(--background-color);
+
+    color:var(--secondary-color);
+
+    line-height:1.6;
+
+    min-height:100vh;
+
+}
+
+
+/* ==========================================================
+   Root Div
+========================================================== */
+
+#root{
+
+    min-height:100vh;
+
+}
+
+
+/* ==========================================================
+   Links
+========================================================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+
+/* ==========================================================
+   Lists
+========================================================== */
+
+ul{
+
+    list-style:none;
+
+}
+
+
+/* ==========================================================
+   Images
+========================================================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+
+/* ==========================================================
+   Buttons
+========================================================== */
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    outline:none;
+
+    transition:0.3s;
+
+    font-family:inherit;
+
+}
+
+
+button:hover{
+
+    opacity:.9;
+
+}
+
+
+/* ==========================================================
+   Inputs
+========================================================== */
+
+input,
+textarea,
+select{
+
+    outline:none;
+
+    border:1px solid var(--border-color);
+
+    font-family:inherit;
+
+}
+
+
+/* ==========================================================
+   Scrollbar
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eeeeee;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary-color);
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+/* ==========================================================
+   App
+========================================================== */
+
+.app{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.app-header{
+
+    background:var(--primary-color);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.app-header h1{
+
+    font-size:36px;
+
+    margin-bottom:10px;
+
+}
+
+.app-header p{
+
+    font-size:18px;
+
+}
+
+
+/* ==========================================================
+   Main
+========================================================== */
+
+.app-content{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+
+/* ==========================================================
+   Welcome Card
+========================================================== */
+
+.welcome-card{
+
+    background:white;
+
+    width:700px;
+
+    max-width:100%;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.welcome-card h2{
+
+    margin-bottom:20px;
+
+    color:var(--primary-color);
+
+}
+
+.welcome-card p{
+
+    margin-bottom:15px;
+
+}
+
+.welcome-card ul{
+
+    margin-top:20px;
+
+}
+
+.welcome-card li{
+
+    padding:10px 0;
+
+    border-bottom:1px solid #eeeeee;
+
+}
+
+
+/* ==========================================================
+   Utility Classes
+========================================================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.mt-1{
+
+    margin-top:10px;
+
+}
+
+.mt-2{
+
+    margin-top:20px;
+
+}
+
+.mt-3{
+
+    margin-top:30px;
+
+}
+
+.mb-1{
+
+    margin-bottom:10px;
+
+}
+
+.mb-2{
+
+    margin-bottom:20px;
+
+}
+
+.mb-3{
+
+    margin-bottom:30px;
+
+}
+
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media(max-width:768px){
+
+    .app-header h1{
+
+        font-size:28px;
+
+    }
+
+    .welcome-card{
+
+        padding:25px;
+
+    }
+
+}

@@ -1,0 +1,36 @@
+# Minimal backend requirements focused on core features:
+# - User accounts (JWT auth)
+# - Stock listing and market data ingestion
+# - ML model training & inference
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Database (Postgres in production; SQLite works for local testing)
+sqlalchemy
+psycopg2-binary
+
+# Config & validation
+python-dotenv
+pydantic
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# HTTP client / data ingestion
+requests
+
+# Data & ML
+numpy
+pandas
+scikit-learn
+joblib
+yfinance
+
+# Testing (optional)
+pytest
+
+# Simple logging (optional)
+loguru
